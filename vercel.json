@@ -1,0 +1,27 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/insights",
+      "has": [
+        {
+          "type": "query",
+          "key": "f91e032c_page",
+          "value": "2"
+        }
+      ],
+      "destination": "/insights-page-2.html"
+    },
+    {
+      "source": "/insights",
+      "has": [
+        {
+          "type": "query",
+          "key": "f91e032c_page",
+          "value": "1"
+        }
+      ],
+      "destination": "/insights-page-1.html"
+    }
+  ]
+}
