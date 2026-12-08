@@ -22,6 +22,14 @@
         }
       ],
       "destination": "/insights-page-1.html"
+    },
+    {
+      "source": "/img/hardening-enterprise-featured.webp",
+      "destination": "/cdn.prod.website-files.com/6b042adc9c96cd458b76d6e4/6b043313f67c244b065090b7_Hardening%20Webflow%20for%20Enterprise_%20Client-First%20Architecture%20at%20Scale%20Featured.webp"
+    },
+    {
+      "source": "/img/hardening-enterprise-thumbnail.webp",
+      "destination": "/cdn.prod.website-files.com/6b042adc9c96cd458b76d6e4/6b0433383deab3f853bf1523_Hardening%20Webflow%20for%20Enterprise_%20Client-First%20Architecture%20at%20Scale%20Thumbnail.webp"
     }
   ]
 }
